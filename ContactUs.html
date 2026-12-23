@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
+
+<title>Vallejo Aquarium </title>
+
+</head>
+
+<body>
+
+<!-- Announcement -->
+<div class="announcement">
+    Specials/sale announcements here
+</div>
+
+<!-- Header -->
+<header>
+    <h2>Vallejo Aquarium</h2>
+<nav class="navbar">
+  <ul class="nav-list">
+    <li><a href="Index.html">Home</a></li>
+    <li class="dropdown">
+      <a href="Fish.html">Fish</a>
+      
+      <div class="mega-menu">
+        <div class="column">
+          <h3>Saltwater</h3>
+         <a href="#">Fish 1</a>
+          <a href="#">Fish 2</a>
+          <a href="#">Fish 3</a>
+          <a href="#">Fish 4</a>
+        </div>
+        <div class="column">
+          <h3>Freshwater</h3>
+          <a href="#">Fish 1</a>
+          <a href="#">Fish 2</a>
+          <a href="#">Fish 3</a>
+          <a href="#">Fish 4</a>
+        </div>
+      </div>
+    </li>
+    <li class="dropdown">
+      <a href="Coral.html">Coral</a>
+      <div class="mega-menu">
+        <div class="column">
+         <a href="Softies.html"> <h4>Softies</h4></a>
+        </div>
+        <div class="column">
+         <a href="SPS.html"> <h4>SPS</h4></a>
+        </div>
+        <div class="column">
+         <a href="LPS.html"> <h4>LPS</h4></a>
+        </div>
+      </div>
+    </li>
+        <li class="dropdown">
+      <a href="Invertebrae.html">Invertebrae</a>
+      <div class="mega-menu">
+        <div class="column">
+          <a href="#"><h4>Clam</h4></a>
+          <a href="#"><h4>2</h4></a>
+          <a href="#"><h4>3</h4></a>
+        </div>
+        <div class="column">
+          <a href="#"><h4>Sea Urchins</h4></a>
+          <a href="#"><h4>1</h4></a>
+          <a href="#"><h4>2</h4></a>
+
+        </div>
+        <div class="column">
+          <a href="#"><h4>Sea Hare</h4></a>
+          <a href="#"><h4>2</h4></a>
+        </div>
+      </div>
+    </li>
+    <li class="dropdown">
+      <a href="Aquarium-Supplies.html">Aquarium Supplies</a>
+      
+      <!-- Wide Dropdown Menu -->
+      <div class="mega-menu">
+        <div class="column">
+          <a href="#"><h4>Tanks</h4></a>
+        </div>
+        <div class="column">
+          <a href="#"><h4>Water Filters</h4></a>
+        </div>
+        <div class="column">
+          <a href="#"><h4>Misc.</h4></a>
+        </div>
+      </div>
+    </li>
+    <li><a href="ContactUs.html">Contact Us</a></li>
+  </ul>
+</nav>
+
+    <button class="cart-button" onclick="toggleCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+
+
+<main class="contact-container">
+      <h1>Contact Us</h1>
+      <div style="font-size: 15px;">
+        <p>Have a question about livestock, dry goods, or an order? Send us a message or visit our store during business hours.</p>
+    </div>
+    <div class="contact-grid">
+      <!-- Contact Form -->
+      <section class="card">
+        <h2>Send a Message</h2>
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="How can we help?" required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </section>
+
+      <!-- Store Details -->
+      <aside class="card">
+        <h2>Store Information</h2>
+
+        <div class="info-block">
+          <h3>Address</h3>
+          <p>
+            611 Florida St<br/>
+            Vallejo, CA 94590
+          </p>
+        </div>
+
+        <div class="info-block">
+          <h3>Phone</h3>
+          <p><a href="tel:5551234567">(707) 552-6725</a></p>
+        </div>
+
+        <div class="info-block">
+          <h3>Email</h3>
+          <p><a href="mailto:info@example.com">info@example.com</a></p>
+        </div>
+
+        <div class="info-block">
+          <h3>Hours</h3>
+          <ul class="hours-list">
+            <li><span>Monday</span><span>Closed</span></li>
+            <li><span>Tuesday – Friday</span><span>12:00 PM – 7:00 PM</span></li>
+            <li><span>Saturday</span><span>11:00 AM – 7:00 PM</span></li>
+            <li><span>Sunday</span><span>11:00 AM – 6:00 PM</span></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <section class="map-section">
+      <!-- Replace the placeholder below with your Google Maps <iframe> embed code -->
+      <p>Google Maps Embed Placeholder</p>
+    </section>
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>Vallejo Aquarium</h3>
+            <p>something something slogan.</p>
+        </div>
+
+        <div>
+            <h3>Customer Service</h3>
+            <p>Contact Us</p>
+            <p>Shipping Information</p>
+            <p>Returns & Refunds</p>
+        </div>
+
+        <div>
+            <h3>Information</h3>
+            <p>About Us</p>
+            <p>Privacy Policy</p>
+            <p>Terms & Conditions</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 Vallejo Aquarium. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<!-- Shopping Cart Sidebar -->
+<div class="cart-sidebar" id="cart-sidebar">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+
+        <button class="close-cart" onclick="toggleCart()">
+            ×
+        </button>
+    </div>
+
+    <div id="cart-items">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <div class="cart-total">
+        Total: $<span id="cart-total">0.00</span>
+    </div>
+
+    <button class="checkout" onclick="checkout()">
+        Continue to Checkout
+    </button>
+
+</div>
+
+<script src="script.js" defert>
+
+</script>
+
+</body>
+</html>
